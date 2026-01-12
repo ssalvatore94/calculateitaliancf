@@ -4,7 +4,6 @@ import { DatePicker } from '@mui/x-date-pickers/DatePicker';
 import { LocalizationProvider } from '@mui/x-date-pickers/LocalizationProvider';
 import { AdapterDateFns } from '@mui/x-date-pickers/AdapterDateFns';
 import { it } from 'date-fns/locale';
-import PersonIcon from '@mui/icons-material/Person';
 import CalendarMonthIcon from '@mui/icons-material/CalendarMonth';
 import CalculateIcon from '@mui/icons-material/Calculate';
 
@@ -81,13 +80,11 @@ const CodiceFiscaleForm: React.FC = () => {
                         label="Cognome" fullWidth value={cognome}
                         onChange={(e) => setCognome(e.target.value.toUpperCase())}
                         error={!!errors.cognome} helperText={errors.cognome}
-                        slotProps={{ input: { startAdornment: <PersonIcon sx={{ mr: 1, color: 'primary.main' }} /> } }}
                     />
                     <TextField
                         label="Nome" fullWidth value={nome}
                         onChange={(e) => setNome(e.target.value.toUpperCase())}
                         error={!!errors.nome} helperText={errors.nome}
-                        slotProps={{ input: { startAdornment: <PersonIcon sx={{ mr: 1, color: 'primary.main' }} /> } }}
                     />
                 </Box>
 

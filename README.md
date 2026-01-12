@@ -30,11 +30,7 @@ A professional, high-performance web application to calculate the Italian Fiscal
 ### Installation
 
 1. **Clone or download** the repository to your local machine.
-2. **Navigate** to the project directory:
-   ```bash
-   cd codicefiscale
-   ```
-3. **Install dependencies**:
+2. **Install dependencies**:
    ```bash
    pnpm install
    ```
