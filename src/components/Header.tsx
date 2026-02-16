@@ -36,10 +36,9 @@ const Header: React.FC = () => {
                     fontWeight: 700,
                     mb: 2,
                     color: 'primary.main',
-                    textTransform: 'lowercase', // As requested: "calcola il codice fiscale"
                 }}
             >
-                calcola il codice fiscale
+                Calcola il Codice Fiscale
             </Typography>
 
             <Typography

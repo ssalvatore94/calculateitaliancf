@@ -117,7 +117,7 @@ const CodiceFiscaleForm: React.FC = () => {
                         startIcon={isCalculating ? <CircularProgress size={20} color="inherit" /> : <CalculateIcon />}
                     >
                         <Box component="span" sx={{ display: { xs: 'none', sm: 'inline' } }}>
-                            Calcola il Codice Fiscale
+                            Calcola CF
                         </Box>
                         <Box component="span" sx={{ display: { xs: 'inline', sm: 'none' } }}>
                             Calcola CF

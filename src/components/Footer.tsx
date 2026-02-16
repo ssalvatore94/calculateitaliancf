@@ -1,5 +1,5 @@
 import React from 'react';
-import { Box, Typography } from '@mui/material';
+import { Box, Link, Typography } from '@mui/material';
 
 const Footer: React.FC = () => {
     return (
@@ -16,6 +16,13 @@ const Footer: React.FC = () => {
             </Typography>
             <Typography variant="caption" color="text.secondary" sx={{ mt: 1, display: 'block' }}>
                 I dati inseriti non vengono memorizzati né trasmessi a terze parti
+            </Typography>
+            <Typography variant="caption" color="text.secondary" sx={{ mt: 1, display: 'block' }}>
+                © {new Date().getFullYear()} Realizzato da Salvatore Saeli •{' '}
+                <Link href="https://www.salvatoresaelidev.it" target="_blank" rel="noreferrer" underline="hover">
+                    www.salvatoresaelidev.it
+                </Link>{' '}
+                • Tutti i diritti riservati
             </Typography>
         </Box>
     );
